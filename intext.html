@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BTS Landing Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      background-color: #000;
+      color: white;
+    }
+
+    .hero {
+      background: url('https://i.imgur.com/Bl3gVJj.jpg') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      max-width: 600px;
+    }
+
+    .section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .video iframe {
+      width: 90%;
+      max-width: 600px;
+      height: 315px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    .social {
+      margin-top: 30px;
+    }
+
+    .social a {
+      display: inline-block;
+      margin: 10px;
+      text-decoration: none;
+      color: #fff;
+      background: #A67CFF;
+      padding: 10px 20px;
+      border-radius: 30px;
+      transition: background 0.3s;
+    }
+
+    .social a:hover {
+      background: #7D5FFF;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2em;
+      }
+
+      .hero p {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>Welcome to the World of BTS</h1>
+    <p>Experience the music, magic, and message of Bangtan Sonyeondan. 💜</p>
+  </section>
+
+  <section class="section about">
+    <h2>About BTS</h2>
+    <p>BTS is a South Korean boy band that has taken the world by storm with their music, performances, and social impact. Join the ARMY and celebrate the journey.</p>
+  </section>
+
+  <section class="section video">
+    <h2>Watch BTS</h2>
+    <iframe src="https://www.youtube.com/embed/WMweEpGlu_U" allowfullscreen></iframe>
+  </section>
+
+  <section class="section social">
+    <h2>Follow BTS</h2>
+    <a href="https://twitter.com/BTS_twt" target="_blank">Twitter</a>
+    <a href="https://www.instagram.com/bts.bighitofficial/" target="_blank">Instagram</a>
+    <a href="https://ibighit.com/bts/" target="_blank">Official Website</a>
+  </section>
+
+</body>
+</html>
